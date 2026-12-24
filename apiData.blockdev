@@ -27,9 +27,9 @@
                 "amount": "1/6"
             },
             "June 2027": {
-                "available": "Available for invites",
-                "hexcode": "#1ac31f",
-                "amount": "2/6"
+                "available": "Nearly Fully Booked",
+                "hexcode": "#ff8000",
+                "amount": "3/6"
             },
             "July 2027": {
                 "available": "Available for invites",
