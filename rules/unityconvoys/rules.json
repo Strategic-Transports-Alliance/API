@@ -1340,6 +1340,82 @@
           ]
         }
       ]
+    },
+    {
+      "id": "staffrequirements",
+      "number": 13,
+      "title": "Staff Requirements",
+      "rules": [
+        {
+          "id": "13.0",
+          "title": "Age Requirements",
+          "content": [
+            {
+              "type": "text",
+              "text": "All staff members must be at least 16 years of age to hold a staff position within Strategic Transports Alliance."
+            }
+          ]
+        },
+        {
+          "id": "13.1",
+          "title": "Professionalism",
+          "content": [
+            {
+              "type": "text",
+              "text": "All staff members are expected to maintain a high standard of professionalism at all times when representing Strategic Transports Alliance, both internally and externally."
+            }
+          ]
+        },
+        {
+          "id": "13.2",
+          "title": "Following instructions",
+          "content": [
+            {
+              "type": "text",
+              "text": "All staff members are required to follow reasonable instructions issued by the following members of management within their respective departments:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Founder",
+                "Director",
+                "Manager",
+                "Assistant Manager"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Staff members are expected to cooperate with management and carry out assigned responsibilities accordingly."
+            }
+          ]
+        },
+        {
+          "id": "13.3",
+          "title": "In-Game Requirements",
+          "content": [
+            {
+              "type": "text",
+              "text": "When participating in-game, all staff members must comply with the same driver requirements as other members of Strategic Transports Alliance."
+            },
+            {
+              "type": "text",
+              "text": "This includes, but is not limited to:"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Using the correct in-game tag.",
+                "Displaying the required VTC livery.",
+                "Following all applicable VTC driver rules and regulations."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "These requirements apply to all staff members, including Directors, regardless of their position or seniority within Strategic Transports Alliance."
+            }
+          ]
+        }
+      ]
     }
   ],
   "disclaimer": {
@@ -1372,7 +1448,8 @@
           "§9 - Advertising Policies",
           "§10 - Providing a Service",
           "§11 - Punishments",
-          "§12 - Team Requirements"
+          "§12 - Team Requirements",
+          "§13 - Staff Requirements"
         ]
       },
       {
